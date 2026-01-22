@@ -1,7 +1,7 @@
 # The Horse Ride
 
-[![Menu Principale](Screenshot-2026-01-22-224359.jpg)](Screenshot-2026-01-22-224359.jpg)
-[![Visualizzazione Corsa](Screenshot-2026-01-22-224501.jpg)](Screenshot-2026-01-22-224501.jpg)
+[![Menu Principale](menu.png)](menu.png)
+[![Visualizzazione Corsa](corsa.png)](corsa.png)
 
 **The Horse Ride** è un gioco console in stile retro realizzato in C++ che simula una emozionante corsa di cavalli con grafica ASCII colorata. I giocatori possono accedere a un menu principale navigabile per visualizzare la corsa in tempo reale, statistiche sui cavalli o tornare al menu[file:4][file:5].
 
@@ -45,10 +45,10 @@ theHorseRide.exe  # Windows
 ## 📸 Screenshot
 
 ### Menu Principale
-![Menu Principale](Screenshot-2026-01-22-224359.jpg)
+![Menu Principale](menu.png)
 
 ### Corsa in Corso
-![Visualizzazione Corsa](Screenshot-2026-01-22-224501.jpg)
+![Visualizzazione Corsa](corsa.png)
 
 ## 📖 Regole del Gioco
 
