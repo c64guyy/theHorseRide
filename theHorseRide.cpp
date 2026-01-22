@@ -61,13 +61,17 @@ int main() {
 
     cout << VERDE_BRILLANTE << "=== MENU PRINCIPALE ===\n" << RESET;;
 
-    cout << "1. Inizia la corsa dei cavalli\n";
-    cout << "2. Visualizza le statistiche\n";
-    cout << "0. Esci\n";
+    //cout << "0. Inizia la corsa dei cavalli\n";
+    //cout << "1. Visualizza le statistiche\n";
+    //cout << "-1. Esci\n";
 
     int scelta;
 
     do {
+
+        cout << "1. Inizia la corsa dei cavalli\n";
+        cout << "2. Visualizza le statistiche\n";
+        cout << "0. Esci\n";
         cout << GIALLO_BRILLANTE << "Scelta: " << RESET;
         cin >> scelta;
 
@@ -75,7 +79,9 @@ int main() {
 
             case 1: { // Gioco principale
 
+                clearScreen();
                 game();
+                getchar();
                 break;
 
             }
